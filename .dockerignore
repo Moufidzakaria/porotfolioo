@@ -1,0 +1,40 @@
+# Dependencies
+node_modules
+npm-debug.log*
+.pnpm-debug.log*
+
+# Production build
+.next/
+out/
+
+# Environment variables
+.env*.local
+.env
+.env.development
+.env.production
+
+# Vercel
+.vercel
+
+# Testing
+coverage/
+
+# IDE
+.vscode/
+.idea/
+
+# OS
+.DS_Store
+*.tsbuildinfo
+
+# Git
+.git
+.gitignore
+
+# Docker
+Dockerfile*
+docker-compose*
+*.md
+
+# Logs
+*.log
